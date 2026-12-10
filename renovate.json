@@ -20,6 +20,13 @@
       "minimumReleaseAge": null
     },
     {
+      "description": "Automerge every non-major update straight to main once CI passes; major updates still open a PR for manual review",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true,
+      "automergeType": "branch",
+      "rebaseWhen": "behind-base-branch"
+    },
+    {
       "groupName": "trusted npm packages",
       "matchPackageNames": [
         "@commitlint/**",
@@ -29,17 +36,7 @@
         "vite-plus",
         "@voidzero-dev/vite-plus-core"
       ],
-      "matchUpdateTypes": ["patch", "minor"],
-      "automerge": true,
-      "automergeType": "branch",
-      "rebaseWhen": "behind-base-branch"
-    },
-    {
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["patch", "minor"],
-      "automerge": true,
-      "automergeType": "branch",
-      "rebaseWhen": "behind-base-branch"
+      "matchUpdateTypes": ["patch", "minor"]
     }
   ]
 }
