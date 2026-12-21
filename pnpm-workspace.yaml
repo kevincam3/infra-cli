@@ -1,5 +1,5 @@
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4000
+  vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4001
 loglevel: info
 minimumReleaseAge: 2880
 engineStrict: true
