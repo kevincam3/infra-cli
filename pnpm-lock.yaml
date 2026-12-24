@@ -190,7 +190,7 @@ importers:
     dependencies:
       figlet:
         specifier: ^1.11.0
-        version: 1.13.0
+        version: 1.13.1
     devDependencies:
       '@commitlint/cli':
         specifier: ^21.2.0
@@ -1300,8 +1300,8 @@ packages:
   fflate@0.8.4:
     resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
-  figlet@1.13.0:
-    resolution: {integrity: sha512-gtv594/YXiGqBNyxnz7OcJkFwJ8VHv8nKPQpg6lKNvkAj3tBVI5rP+sapaTQ96EsBl063MNZMGwCjB80ymcnXA==}
+  figlet@1.13.1:
+    resolution: {integrity: sha512-phF8skzn6b5jMUtb9Tj1gtEyxUpyaVn5sN09NQbz1wmwDczKLPYplaMwzFk5RIhs18zHHWwob6VqAh4Q5OXKQg==}
     engines: {node: '>= 17.0.0'}
     hasBin: true
 
@@ -3331,7 +3331,7 @@ snapshots:
 
   fflate@0.8.4: {}
 
-  figlet@1.13.0:
+  figlet@1.13.1:
     dependencies:
       commander: 14.0.3
 
